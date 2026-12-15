@@ -1,0 +1,6 @@
+# All crawlers welcome, including search engines and AI crawlers
+# (GPTBot, OAI-SearchBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, etc.).
+User-agent: *
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml
