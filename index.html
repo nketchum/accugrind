@@ -344,6 +344,10 @@ a:hover { color: var(--green-dark); }
   }
 }
 
+.hero__heading {
+  letter-spacing: -0.1rem;
+}
+
 .hero__lede {
   margin-top: 1.25rem;
   font-size: 1.25rem;
@@ -571,6 +575,11 @@ a:hover { color: var(--green-dark); }
   align-items: center;
 }
 
+#contact-title {
+  color: var(--white);
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+}
+
 @media (max-width: 34rem) {
   .contact__pitch {
     text-align: center;
@@ -665,7 +674,7 @@ a:hover { color: var(--green-dark); }
           <img class="hero__logo" src="images/accugrind-logo-stacked.png" alt="AccuGrind" width="800" height="453">
 
           <p class="eyebrow">Tree &amp; stump service — Maricopa &amp; Pinal Counties, AZ</p>
-          <h1>Tree and stump work, done right the first time.</h1>
+          <h1 class="hero__heading">Tree and stump work, done right the first time.</h1>
           <p class="hero__lede">
             Serving Maricopa and Pinal counties and the Southeast Phoenix Metro—including Casa Grande, Maricopa, San Tan Valley, Queen Creek, and surrounding communities.
           </p>
@@ -691,8 +700,7 @@ a:hover { color: var(--green-dark); }
             Best size: landscape, 1600 x 1200 or larger (4:3). The CSS crops it to fit.
           -->
           <div class="photo-placeholder">
-            <span class="photo-placeholder__label">Bucket truck photo</span>
-            <span class="photo-placeholder__hint">1600 × 1200 or larger</span>
+            <img src="images/hero-bucket-truck.jpg" alt="Photo of a red truck with a lift bucket">
           </div>
         </figure>
       </div>
@@ -701,7 +709,7 @@ a:hover { color: var(--green-dark); }
     <section class="services" aria-labelledby="services-title">
       <div class="container">
         <p class="eyebrow">Services</p>
-        <h2 id="services-title">Four services. One standard of work.</h2>
+        <h2 id="services-title">Four services. One standard of quality.</h2>
 
         <ul class="service-grid">
           <li class="service" id="stump-removal">
@@ -746,8 +754,8 @@ a:hover { color: var(--green-dark); }
     <section class="contact" aria-labelledby="contact-title">
       <div class="container contact__inner">
         <div class="contact__pitch">
-          <h2 id="contact-title">Let's get your job on the schedule.</h2>
-          <p>Fill out a brief form describing your job, or call to talk it through at (517) 285-2050.</p>
+          <h3 id="contact-title">Let's get your job on the schedule.</h3>
+          <p>Describe your job and provide your contact details, or call to talk it through at (517) 285-2050.</p>
           <!-- <a class="btn btn--accent" href="mailto:accugrind@gmail.com?subject=Estimate%20request">Email AccuGrind</a> -->
           <a class="btn btn--accent" href="#tally-open=kbAdjo&tally-emoji-text=👋&tally-emoji-animation=wave">Get your best estimate &rarr;</a>
           <!-- <iframe data-tally-src="https://tally.so/embed/kbAdjo?alignLeft=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="650" frameborder="0" marginheight="0" marginwidth="0" title="Let&#x27;s schedule your job."></iframe> -->
